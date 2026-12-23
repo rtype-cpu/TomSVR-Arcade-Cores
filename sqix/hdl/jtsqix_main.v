@@ -265,7 +265,7 @@ jtframe_8751mcu #(.SYNC_XDATA(0)) u_mcu(
     .prom_we    ( prom_we     )
 );
 `else
-initial begin rom_cs=0; tbank=0; bpage=0; end
+initial begin rom_cs=0; tbank=0; bpage=0; flip=0; end
 assign z80_sem=0, mcu_sem=0;
 assign cpu_dout=0, rom_addr=0, ram_addr=0, ram_we=0, pal_addr=0, pal_we=0, bmp0_addr=0, bmp0_we=0, bmp1_addr=0, bmp1_we=0,
        psg0=0, psg1=0;
